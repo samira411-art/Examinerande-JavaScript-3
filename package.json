@@ -1,0 +1,39 @@
+{
+  "name": "receptbanken-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Receptbanken – Strapi-backend",
+  "scripts": {
+    "setup": "node scripts/create-env.js",
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi/database": "5.67.0",
+    "@strapi/plugin-cloud": "5.67.0",
+    "@strapi/plugin-users-permissions": "5.67.0",
+    "@strapi/strapi": "5.67.0",
+    "better-sqlite3": "12.11.1",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.30.3",
+    "styled-components": "^6.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "4c241345-eace-4504-90b1-5baa8b023abf",
+    "installId": "ebc1c8b2cfe91ba71b48356d03b4ca0bc257c3b5860c7815faa2a2573edfd59b",
+    "telemetryDisabled": true
+  }
+}
