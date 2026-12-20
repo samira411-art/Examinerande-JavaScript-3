@@ -25,7 +25,7 @@ DATABASE_CLIENT=sqlite
 DATABASE_FILENAME=.tmp/data.db
 
 # Adresser som får anropa API:t (React-appen)
-CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
+CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173,http://localhost:5174,http://127.0.0.1:5174
 
 # Sätt till false om du inte vill ha exempeldata
 SEED_DATA=true
